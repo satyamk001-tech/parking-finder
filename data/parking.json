@@ -1,0 +1,6 @@
+[
+  {"name": "Sector 17 Parking", "lat": 30.7415, "lng": 76.7821, "status": "Available"},
+  {"name": "Elante Mall Parking", "lat": 30.7050, "lng": 76.8013, "status": "Full"},
+  {"name": "ISBT Sector 43 Parking", "lat": 30.7215, "lng": 76.7680, "status": "Available"},
+  {"name": "PGI Parking", "lat": 30.7635, "lng": 76.7765, "status": "Full"}
+]

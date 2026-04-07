@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+#map {
+    height: 100vh;
+}
+
+.available {
+    color: green;
+    font-weight: bold;
+}
+
+.full {
+    color: red;
+    font-weight: bold;
+}
